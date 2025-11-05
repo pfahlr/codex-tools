@@ -1,0 +1,12 @@
+# github_review_to_issue_command.yaml
+spec:
+  id: github_review_to_issue_command
+  title: Add CLI command to create issues from review comments
+  description: Convert flagged PR comments to issues using GitHubClient + ReviewParser
+  steps:
+    - In `__main__.py`, add `reviews-to-issues` command using argparse
+    - Use ReviewParser to scan PRs for matching comments
+    - Create issues using GitHubClient with a "codex-auto" label
+  success:
+    - Command creates 1+ issues for comments with keywords
+    - Output logs issue numbers

@@ -1,0 +1,14 @@
+# github_git_commit_detection.yaml
+spec:
+  id: github_git_commit_detection
+  title: Detect recent commit for issue resolution
+  description: Automatically determine the most recent commit affecting changed files after resolving an issue.
+  steps:
+    - After Codex run, use `git diff` to detect changes
+    - Stage modified files and commit with summary
+    - Capture the commit hash
+    - Use it when calling `close-issue`
+  success:
+    - Commit hash logged and stored
+    - Matches modified files
+    - Verified via `git log`

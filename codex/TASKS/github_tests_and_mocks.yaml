@@ -1,0 +1,13 @@
+# github_tests_and_mocks.yaml
+spec:
+  id: github_tests_and_mocks
+  title: Implement test suite with mocks for GitHubClient and CLI
+  description: Create unit tests for all CLI commands using unittest or pytest and mock GitHub API calls.
+  steps:
+    - Add test/ directory with test_github_client.py, test_review_parser.py, etc.
+    - Use unittest.mock or pytest-mock
+    - Validate CLI command behavior and GitHub API logic
+  success:
+    - Tests pass via `pytest`
+    - Coverage > 80%
+    - CI-ready

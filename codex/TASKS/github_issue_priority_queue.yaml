@@ -1,0 +1,12 @@
+# github_issue_priority_queue.yaml
+spec:
+  id: github_issue_priority_queue
+  title: Add priority sorting for issues
+  description: Allow issues to be sorted by priority label (e.g. priority:high) when resolving or listing.
+  steps:
+    - Add label parsing logic in `list-issues` and `resolve-issue`
+    - Sort issues by label value using priority convention: high > medium > low
+    - Allow CLI flag `--prioritized`
+  success:
+    - Sorted output reflects label priority
+    - Test cases for label parsing + sorting

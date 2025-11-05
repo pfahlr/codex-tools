@@ -1,0 +1,14 @@
+# github_multi_issue_processing.yaml
+spec:
+  id: github_multi_issue_processing
+  title: Support resolving multiple issues with a label
+  description: Add support to resolve multiple issues using --all or --label options to batch resolve them via Codex.
+  steps:
+    - Extend `resolve-issue` to accept `--label` or `--all`
+    - Fetch matching issues using GitHubClient
+    - Iterate and run Codex for each
+    - Print summary table of actions
+  success:
+    - Multiple issues processed
+    - Skips already-closed issues
+    - Output is clearly logged

@@ -1,0 +1,13 @@
+# github_cli_scaffold.yaml
+spec:
+  id: github_cli_scaffold
+  title: Scaffold GitHub CLI tool layout
+  description: Create the directory layout for codex-tools/github and stub the main CLI and modules.
+  steps:
+    - Create directory structure `codex-tools/github`
+    - Add `__main__.py` with CLI parser stub using argparse
+    - Create empty files: `github_client.py`, `issue_manager.py`, `review_parser.py`, `utils.py`
+    - Add a README.md file describing the project structure
+  success:
+    - All files are created
+    - `python -m github --help` runs without error

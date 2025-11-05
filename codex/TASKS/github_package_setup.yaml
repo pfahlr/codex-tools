@@ -1,0 +1,14 @@
+# github_package_setup.yaml
+spec:
+  id: github_package_setup
+  title: Prepare codex-github CLI tool for packaging and installation
+  description: Add setup.py or pyproject.toml to package the GitHub CLI as an installable tool.
+  steps:
+    - Add pyproject.toml or setup.py
+    - Configure entry point as `codex-github`
+    - Update README with installation
+    - Validate install via pipx or pip install -e .
+  success:
+    - Tool installable via pipx
+    - CLI available globally as `codex-github`
+    - Version/tag present

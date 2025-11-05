@@ -1,0 +1,14 @@
+# github_auth_token_loader.yaml
+spec:
+  id: github_auth_token_loader
+  title: Implement GitHub token loader utility
+  description: Load GitHub token via --token, $GITHUB_TOKEN, or ~/.github_token fallback in utils.py
+  steps:
+    - Implement `load_token(override)` in `utils.py`
+    - Check for override first
+    - Fallback to env var GITHUB_TOKEN
+    - Then fallback to file `~/.github_token`
+    - Raise informative error if not found
+  success:
+    - Script runs using token from CLI, env, or file
+    - Errors with clear message if none found

@@ -1,0 +1,12 @@
+# github_codex_prompt_template.yaml
+spec:
+  id: github_codex_prompt_template
+  title: Improve Codex prompt formatting
+  description: Make the prompt given to Codex during issue resolution more descriptive and consistent.
+  steps:
+    - Update `resolve_issue_with_codex` method
+    - Structure prompt: "Fix the following GitHub issue..." with metadata block
+    - Ensure body formatting is markdown-safe
+  success:
+    - Prompt is clear and consistent
+    - Improves Codex completion accuracy

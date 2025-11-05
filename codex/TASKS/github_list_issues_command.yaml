@@ -1,0 +1,12 @@
+# github_list_issues_command.yaml
+spec:
+  id: github_list_issues_command
+  title: Add CLI command to list open issues
+  description: Create a command in the CLI to display open issues in a given repository, optionally filtering by label.
+  steps:
+    - In `__main__.py`, add a `list-issues` command to argparse
+    - Call `github.get_issues(repo, state='open', label=label)`
+    - Print issue numbers and titles
+  success:
+    - `list-issues` displays all open issues
+    - Optionally filtered by `--label`

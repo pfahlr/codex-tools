@@ -1,0 +1,13 @@
+# github_hook_codex_runner.yaml
+spec:
+  id: github_hook_codex_runner
+  title: Add integration point between github CLI and codex task runner
+  description: Enable calling github commands from within the Codex task execution pipeline.
+  steps:
+    - Update Codex runner shell to call github CLI before or after each task
+    - Enable config flag to toggle auto-issue-mode
+    - Log review-to-issue or resolve/close results per task
+  success:
+    - GitHub CLI runs inline without error
+    - Flags control behavior
+    - Logs include cross-links

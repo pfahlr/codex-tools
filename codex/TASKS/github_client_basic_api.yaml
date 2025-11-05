@@ -1,0 +1,12 @@
+# github_client_basic_api.yaml
+spec:
+  id: github_client_basic_api
+  title: Create GitHubClient class for core API access
+  description: Implement GitHubClient class with methods to fetch repos, PRs, issues, comments, reviews
+  steps:
+    - Create `GitHubClient` class in `github_client.py`
+    - Initialize with GitHub token via PyGithub
+    - Add methods: `get_repo`, `get_open_prs`, `get_reviews`, `get_comments`, `get_issues`, `create_issue`, `comment_on_issue`, `close_issue`
+  success:
+    - Functions fetch correct data from public repos
+    - Create test issue and close it programmatically

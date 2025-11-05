@@ -1,0 +1,13 @@
+# github_docs_readme.yaml
+spec:
+  id: github_docs_readme
+  title: Write README.md for codex-github tool
+  description: Add complete documentation including setup, usage, and CLI command reference.
+  steps:
+    - Document all commands with usage examples
+    - Describe authentication methods and integration
+    - Add architecture diagram or usage flowchart if possible
+  success:
+    - README.md renders cleanly
+    - CLI usage copy-pasteable
+    - Validated by internal use

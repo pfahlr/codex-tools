@@ -1,0 +1,14 @@
+# github_resolve_issue_codex.yaml
+spec:
+  id: github_resolve_issue_codex
+  title: Add CLI command to resolve an issue with Codex
+  description: Automatically run Codex CLI to attempt resolution of a GitHub issue using its title and body as prompt.
+  steps:
+    - In `__main__.py`, add a `resolve-issue` command
+    - Fetch issue by number
+    - Use subprocess to invoke `codex --full-auto` with issue body as input
+    - Provide clear terminal output of success/failure
+  success:
+    - Codex runs with correct prompt
+    - Prompt includes issue title + body
+    - Output indicates next steps (e.g., commit)

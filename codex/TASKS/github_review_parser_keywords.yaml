@@ -1,0 +1,13 @@
+# github_review_parser_keywords.yaml
+spec:
+  id: github_review_parser_keywords
+  title: Implement review comment parser for issue-worthy content
+  description: Detect keywords in PR comments and format short summaries for issue creation.
+  steps:
+    - Define `ReviewParser` class in `review_parser.py`
+    - Add keywords like 'bug', 'fix', 'error', 'broken', 'fails'
+    - Method should scan comment body and extract title/summary
+    - Should return a list of (title, body) issue tuples
+  success:
+    - PR comments with keyword produce issue-ready payloads
+    - False positives avoided with basic heuristics

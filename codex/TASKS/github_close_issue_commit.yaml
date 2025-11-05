@@ -1,0 +1,13 @@
+# github_close_issue_commit.yaml
+spec:
+  id: github_close_issue_commit
+  title: Add CLI command to close a GitHub issue with commit reference
+  description: Post a comment to an issue referencing the commit hash and close the issue programmatically.
+  steps:
+    - In `__main__.py`, add a `close-issue` command
+    - Accept issue number and commit hash as arguments
+    - Use `comment_on_issue(issue, msg)` to note the commit
+    - Use `close_issue(issue)` to mark as closed
+  success:
+    - Issue is closed on GitHub
+    - Comment contains commit hash in markdown format
