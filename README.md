@@ -65,9 +65,6 @@ codex-tools/
 
 ## 🔮 Coming Soon
 - `codex-docs` — Generate docs from code and comments
-- `codex-cloud` — Integrate with Codex Cloud prompts
-- `codex-bugs` — Bug triage from logs & test failures
-
 ---
 
 ## 📜 License
